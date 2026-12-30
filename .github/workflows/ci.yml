@@ -89,6 +89,7 @@ jobs:
         java:
         - '17'
         - '21'
+        - '25'
     steps:
     - name: Git Checkout
       uses: actions/checkout@v7.0.1
